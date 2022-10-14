@@ -1,7 +1,3 @@
-# Useful tool: evtest
-
-
-Check in#  system hid path example
 (terminal) cd /sys/bus/hid/devices
 (terminal) ls -l
 You might be able to see : 
@@ -17,7 +13,7 @@ HID_NAME=hid 2575:7400
 HID_PHYS=1-002c
 HID_UNIQ=
 MODALIAS=hid:b0018g0004v00002575p00007400
-get HID_PHYS
+
 (terminal) cd /sys/bus/i2c/devices/1-002c
 (terminal) cat uevent
 You might be able to see :
@@ -27,7 +23,9 @@ OF_FULLNAME=/i2c@ff110000/ts@2c
 OF_COMPATIBLE_0=wdt,hid
 OF_COMPATIBLE_N=1
 MODALIAS=i2c:hid
-
+(terminal) cd /sys/bus/i2c/drivers/i2c_hid
+(terminal) echo "1-002c" | sudo tee -a  unbind
+(terminal) echo "1-002c" | sudo tee -a  bind
 
 
  
