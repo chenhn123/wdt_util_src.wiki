@@ -1,1 +1,0 @@
-https://chromium.googlesource.com/chromiumos/platform/touch_updater/+/refs/heads/main/scripts/
