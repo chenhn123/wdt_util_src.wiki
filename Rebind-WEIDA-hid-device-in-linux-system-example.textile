@@ -24,8 +24,8 @@ OF_COMPATIBLE_0=wdt,hid
 OF_COMPATIBLE_N=1
 MODALIAS=i2c:hid
 (terminal) cd /sys/bus/i2c/drivers/i2c_hid
-(terminal) echo "1-002c" | sudo tee -a  unbind
-(terminal) echo "1-002c" | sudo tee -a  bind
+(terminal) echo 1-002c | sudo tee -a  unbind
+(terminal) echo 1-002c | sudo tee -a  bind
 
 
  
