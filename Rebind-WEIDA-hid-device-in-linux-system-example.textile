@@ -23,6 +23,8 @@ OF_FULLNAME=/i2c@ff110000/ts@2c
 OF_COMPATIBLE_0=wdt,hid
 OF_COMPATIBLE_N=1
 MODALIAS=i2c:hid
+Note: Because DRIVER could be i2c_hid, i2c_hid_acpi,  i2c_hid_of
+So we have to find the path according to the driver's  module .
 (terminal) cd /sys/bus/i2c/drivers/i2c_hid
 (terminal) sudo echo 1-002c | sudo tee -a  unbind
 (terminal) sudo echo 1-002c | sudo tee -a  bind
