@@ -26,6 +26,8 @@ MODALIAS=i2c:hid
 (terminal) cd /sys/bus/i2c/drivers/i2c_hid
 (terminal) sudo echo 1-002c | sudo tee -a  unbind
 (terminal) sudo echo 1-002c | sudo tee -a  bind
-
+or 
+(terminal) sudo echo -n 1-002c > unbind
+(terminal) sudo echo -n 1-002c > bind
 
  
