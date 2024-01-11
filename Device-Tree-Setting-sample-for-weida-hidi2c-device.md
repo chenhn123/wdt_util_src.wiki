@@ -5,7 +5,6 @@
 		pinctrl-names = "default";
 		pinctrl-0 = <&touchscreen_pins>;
 		interrupts-extended = <&pio 155 IRQ_TYPE_LEVEL_LOW>;
-
 		post-power-on-delay-ms = <200>;
 		hid-descr-addr = <0x0020>;
 	};
