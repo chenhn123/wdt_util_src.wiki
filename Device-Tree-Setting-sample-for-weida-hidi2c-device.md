@@ -1,5 +1,5 @@
-&i2c0 {
 
+&i2c0 {
 	touchscreen@2c {
 		compatible = "hid-over-i2c";
 		reg = <0x2c>;
@@ -9,5 +9,4 @@
 		post-power-on-delay-ms = <200>;
 		hid-descr-addr = <0x0020>;
 	};
-
 };
