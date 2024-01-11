@@ -1,4 +1,3 @@
-
 &i2c0 {
 	touchscreen@2c {
 		compatible = "hid-over-i2c";
