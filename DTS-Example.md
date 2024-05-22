@@ -1,0 +1,1 @@
+https://github.com/torvalds/linux/blob/29c73fc794c83505066ee6db893b2a83ac5fac63/arch/arm64/boot/dts/mediatek/mt8183-kukui-jacuzzi-burnet.dts
