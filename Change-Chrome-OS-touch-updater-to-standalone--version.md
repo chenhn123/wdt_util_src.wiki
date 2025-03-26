@@ -1,3 +1,5 @@
-1. wdt_util Path in Chrome OS:/usr/sbin
-2. Making Changes to the Filesystem
+1. (dut) $ sudo /usr/share/vboot/bin/make_dev_ssd.sh --remove_rootfs_verification
+2. reboot. Your rootfs will be mounted read/write.
+3. Replace system /usr/sbin/wdt_util to standalone wdt_util 
+4. Reference
 https://chromium.googlesource.com/chromiumos/docs/+/master/developer_mode.md
